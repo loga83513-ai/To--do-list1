@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Practice coding",
+      "checked": true
+    },
+    {
+      "id": 2,
+      "name": "Play cricket",
+      "checked": false
+    }
+  ]
+}
